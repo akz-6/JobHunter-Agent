@@ -1,0 +1,16 @@
+openai
+python-dotenv
+requests
+pydantic
+faiss-cpu
+sentence-transformers
+numpy
+ddgs
+playwright
+beautifulsoup4
+simhash
+fake-useragent
+
+rich
+
+trafilatura

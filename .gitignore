@@ -1,0 +1,41 @@
+# Ambientes Virtuais
+venv/
+.venv/
+env/
+
+# Variáveis de Ambiente e Segredos (CRÍTICO)
+.env
+.env.*
+credentials.json
+secrets.json
+*.pem
+
+# Cache e Arquivos Compilados do Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Bancos de Dados Locais e Vetoriais
+*.sqlite3
+*.db
+chroma_db/
+faiss_index/
+
+# Pastas de Dados e Outputs de Scraping
+data/
+outputs/
+*.csv
+*.xlsx
+*.json 
+
+# Playwright / Testes
+test-results/
+playwright-report/
+blob-report/
+
+# Configurações de IDE e SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
